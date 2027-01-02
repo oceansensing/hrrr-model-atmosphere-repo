@@ -1,0 +1,278 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2027-01-02T16:58:22Z",
+ "mode": "full",
+ "run": {
+  "id": "53328096848",
+  "url": "https://github.com/oceansensing/hrrr-model-atmosphere-repo/actions/runs/53328096848"
+ },
+ "schedule": {
+  "crons": [
+   "55 * * * *"
+  ],
+  "longestGapHours": 1.0
+ },
+ "products": {
+  "refc-hrrr": {
+   "title": "HRRR forecast radar: composite reflectivity",
+   "roots": [
+    "refc-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T15:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "prate-hrrr": {
+   "title": "HRRR precipitation rate",
+   "roots": [
+    "prate-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T15:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "gust-hrrr": {
+   "title": "HRRR wind gusts at the surface",
+   "roots": [
+    "gust-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "vis-hrrr": {
+   "title": "HRRR visibility at the surface",
+   "roots": [
+    "vis-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "air-hrrr": {
+   "title": "HRRR 2 m air temperature",
+   "roots": [
+    "air-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "dew-hrrr": {
+   "title": "HRRR 2 m dew point",
+   "roots": [
+    "dew-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "feels-hrrr": {
+   "title": "HRRR feels-like temperature, by NWS's wind chill and heat index",
+   "roots": [
+    "feels-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "ceil-hrrr": {
+   "title": "HRRR cloud ceiling above the ground",
+   "roots": [
+    "ceil-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "smoke-hrrr": {
+   "title": "HRRR smoke near the ground",
+   "roots": [
+    "smoke-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "cape-hrrr": {
+   "title": "HRRR convective available potential energy, the lowest 255 hPa",
+   "roots": [
+    "cape-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "snod-hrrr": {
+   "title": "HRRR snow depth",
+   "roots": [
+    "snod-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "wspd-hrrr": {
+   "title": "HRRR 10 m wind speed",
+   "roots": [
+    "wspd-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  },
+  "wind-hrrr": {
+   "title": "HRRR 10 m wind",
+   "roots": [
+    "wind-hrrr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T16:58:22Z",
+   "updated": "2027-01-02T16:58:22Z",
+   "hour": "2027-01-02T17:00:00Z",
+   "modelRun": "2027-01-02T12:00:00Z",
+   "source": "NOAA NCEP HRRR",
+   "hours": [
+    "2027-01-02T17:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.03,
+   "nearestOffsetHours": -0.03
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "snod-hrrr",
+ "title": "HRRR snow depth",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:58:22Z",
+ "began": "2027-01-02T16:58:09Z",
+ "updated": "2027-01-02T16:58:22Z",
+ "hour": "2027-01-02T17:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP HRRR",
+ "hours": [
+  "2027-01-02T17:00:00Z"
+ ],
+ "files": {
+  "snod-hrrr.json": {
+   "bytes": 580732,
+   "sha256": "345c24faf80b9010d964e5e57339c2278c77668d4becc09711add5ce5dbc3105"
+  },
+  "snod-hrrr.v20270102T1700Z.json": {
+   "bytes": 573065
+  }
+ },
+ "tiles": {
+  "tiles-snod-hrrr": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

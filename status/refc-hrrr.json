@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "product": "refc-hrrr",
+ "title": "HRRR forecast radar: composite reflectivity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:58:22Z",
+ "began": "2027-01-02T16:58:03Z",
+ "updated": "2027-01-02T16:58:22Z",
+ "hour": "2027-01-02T17:00:00Z",
+ "modelRun": "2027-01-02T15:00:00Z",
+ "source": "NOAA NCEP HRRR",
+ "hours": [
+  "2027-01-02T17:00:00Z"
+ ],
+ "files": {
+  "refc-hrrr.json": {
+   "bytes": 656233,
+   "sha256": "1c715bfc68cc3a1b1e87e2554218e04dfa7471c555c77f0f9992159396c50be6"
+  },
+  "refc-hrrr.v20270102T1700Z.json": {
+   "bytes": 648566
+  },
+  "refc-hrrr.v20270102T1800Z.json": {
+   "bytes": 644679
+  },
+  "refc-hrrr.v20270102T1900Z.json": {
+   "bytes": 642180
+  },
+  "refc-hrrr.v20270102T2000Z.json": {
+   "bytes": 640444
+  },
+  "refc-hrrr.v20270102T2100Z.json": {
+   "bytes": 637837
+  },
+  "refc-hrrr.v20270102T2200Z.json": {
+   "bytes": 634857
+  },
+  "refc-hrrr.v20270102T2300Z.json": {
+   "bytes": 631750
+  },
+  "refc-hrrr.v20270103T0000Z.json": {
+   "bytes": 628661
+  },
+  "refc-hrrr.v20270103T0100Z.json": {
+   "bytes": 625831
+  },
+  "refc-hrrr.v20270103T0200Z.json": {
+   "bytes": 624410
+  },
+  "refc-hrrr.v20270103T0300Z.json": {
+   "bytes": 622748
+  },
+  "refc-hrrr.v20270103T0400Z.json": {
+   "bytes": 621219
+  },
+  "refc-hrrr.v20270103T0500Z.json": {
+   "bytes": 619624
+  },
+  "refc-hrrr.v20270103T0600Z.json": {
+   "bytes": 617921
+  },
+  "refc-hrrr.v20270103T0700Z.json": {
+   "bytes": 616896
+  },
+  "refc-hrrr.v20270103T0800Z.json": {
+   "bytes": 617002
+  },
+  "refc-hrrr.v20270103T0900Z.json": {
+   "bytes": 617039
+  }
+ },
+ "tiles": {
+  "tiles-refc-hrrr": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270102T1800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270102T1900Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270102T2000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270102T2100Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270102T2200Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270102T2300Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0100Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0200Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0300Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0400Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0500Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0600Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0700Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-refc-hrrr.v20270103T0900Z": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

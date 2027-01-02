@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "ceil-hrrr",
+ "title": "HRRR cloud ceiling above the ground",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:58:22Z",
+ "began": "2027-01-02T16:58:09Z",
+ "updated": "2027-01-02T16:58:22Z",
+ "hour": "2027-01-02T17:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP HRRR",
+ "hours": [
+  "2027-01-02T17:00:00Z"
+ ],
+ "files": {
+  "ceil-hrrr.json": {
+   "bytes": 817206,
+   "sha256": "06e9888626f69e3d36fada4e328841dbf77da856b9f09d4fcd3ffcbf18572ea4"
+  },
+  "ceil-hrrr.v20270102T1700Z.json": {
+   "bytes": 809539
+  }
+ },
+ "tiles": {
+  "tiles-ceil-hrrr": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

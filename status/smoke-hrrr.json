@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "smoke-hrrr",
+ "title": "HRRR smoke near the ground",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:58:22Z",
+ "began": "2027-01-02T16:58:09Z",
+ "updated": "2027-01-02T16:58:22Z",
+ "hour": "2027-01-02T17:00:00Z",
+ "modelRun": "2027-01-02T12:00:00Z",
+ "source": "NOAA NCEP HRRR",
+ "hours": [
+  "2027-01-02T17:00:00Z"
+ ],
+ "files": {
+  "smoke-hrrr.json": {
+   "bytes": 521471,
+   "sha256": "db13f93d8cc9b9d5650ee4fe2bbabae4bcf906864e9417ab3eaf4ad69ffca9dc"
+  },
+  "smoke-hrrr.v20270102T1700Z.json": {
+   "bytes": 513736
+  }
+ },
+ "tiles": {
+  "tiles-smoke-hrrr": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}

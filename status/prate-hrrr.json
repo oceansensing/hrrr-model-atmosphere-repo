@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "product": "prate-hrrr",
+ "title": "HRRR precipitation rate",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:58:22Z",
+ "began": "2027-01-02T16:58:03Z",
+ "updated": "2027-01-02T16:58:22Z",
+ "hour": "2027-01-02T17:00:00Z",
+ "modelRun": "2027-01-02T15:00:00Z",
+ "source": "NOAA NCEP HRRR",
+ "hours": [
+  "2027-01-02T17:00:00Z"
+ ],
+ "files": {
+  "prate-hrrr.json": {
+   "bytes": 471149,
+   "sha256": "efdcd7a797068fe7db66011cef52d4e8139f09e9aa0a90b5506a068f462598c8"
+  },
+  "prate-hrrr.v20270102T1700Z.json": {
+   "bytes": 463414
+  },
+  "prate-hrrr.v20270102T1800Z.json": {
+   "bytes": 468108
+  },
+  "prate-hrrr.v20270102T1900Z.json": {
+   "bytes": 469435
+  },
+  "prate-hrrr.v20270102T2000Z.json": {
+   "bytes": 470675
+  },
+  "prate-hrrr.v20270102T2100Z.json": {
+   "bytes": 472715
+  },
+  "prate-hrrr.v20270102T2200Z.json": {
+   "bytes": 474241
+  },
+  "prate-hrrr.v20270102T2300Z.json": {
+   "bytes": 474864
+  },
+  "prate-hrrr.v20270103T0000Z.json": {
+   "bytes": 475488
+  },
+  "prate-hrrr.v20270103T0100Z.json": {
+   "bytes": 475741
+  },
+  "prate-hrrr.v20270103T0200Z.json": {
+   "bytes": 477319
+  },
+  "prate-hrrr.v20270103T0300Z.json": {
+   "bytes": 478553
+  },
+  "prate-hrrr.v20270103T0400Z.json": {
+   "bytes": 479184
+  },
+  "prate-hrrr.v20270103T0500Z.json": {
+   "bytes": 478243
+  },
+  "prate-hrrr.v20270103T0600Z.json": {
+   "bytes": 479070
+  },
+  "prate-hrrr.v20270103T0700Z.json": {
+   "bytes": 480744
+  },
+  "prate-hrrr.v20270103T0800Z.json": {
+   "bytes": 482454
+  },
+  "prate-hrrr.v20270103T0900Z.json": {
+   "bytes": 484477
+  }
+ },
+ "tiles": {
+  "tiles-prate-hrrr": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270102T1800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270102T1900Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270102T2000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270102T2100Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270102T2200Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270102T2300Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0000Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0100Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0200Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0300Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0400Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0500Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0600Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0700Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0800Z": {
+   "state": "fresh",
+   "reason": null
+  },
+  "tiles-prate-hrrr.v20270103T0900Z": {
+   "state": "fresh",
+   "reason": null
+  }
+ }
+}
